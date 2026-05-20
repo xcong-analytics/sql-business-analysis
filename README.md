@@ -27,3 +27,7 @@ real-world business intelligence tasks.
 ## Tools
 - MySQL 8.0
 - MySQL Workbench
+
+## Data Source
+Practice database from [Mosh Hamedani's MySQL course](https://codewithmosh.com), 
+used for demonstrating SQL query techniques.
